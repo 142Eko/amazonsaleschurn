@@ -47,19 +47,16 @@ Merchant (18.74%) is significantly riskier than Amazon (12.84%).
 The riskiest segment is Merchant + Standard (18.74%), while Amazon + Standard is actually the safest (4.47%). The risk is not about shipping speed, but about who processes the order.
 
 
-### 3.3 Size
-XS has the highest churn (17.1%), with a clear ordering XS > S > M > L > XL. Size mismatch is a key Cancel trigger.
-
 ![Churn Rate by Size](images/size.png)
 
 **Insight:** Most likely due to size chart / fitting issues. XS customers are more often disappointed because the size does not match expectations, then they never come back.
 
-### 3.4 Category
+### 3.3 Category
 Set (14.96%) and kurta (14.86%) are highest. Dupatta (0%) was ignored because n < 5.
 
 ![Churn Rate by Category](images/cat.png)
 
-### 3.5 B2B vs B2C
+### 3.4 B2B vs B2C and Shipment
 B2B orders are much safer (8.51%) than B2C (14.60%).
 
 ![B2B and Ship](images/b2b_ship.png)
