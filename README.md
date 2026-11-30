@@ -116,7 +116,7 @@ Without `scale_pos_weight`, XGBoost achieved 85.44% Accuracy but 0% Recall (it n
 3.  **Churn Prediction (Simulator):** Input new customer data (Fulfilment, Size, Category, etc.) -> instantly get `Churn / Not Churn` prediction + probability.
 4.  **What-If Analysis:** Try changing Fulfilment from Merchant to Amazon, see if churn probability drops.
 
-![Streamlit Test](images/teststreamlit.png)
+<img src="images/teststreamlit.png" width="600">
 
 
 ## 7. Tech Stack
