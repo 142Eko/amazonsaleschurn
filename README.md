@@ -9,7 +9,7 @@ Churn Rate: **14.56% (18,325 Cancelled out of 125,848 orders)**
 **Live Demo:** https://ekorachmatsatrio-amazonorder-churnprediction.streamlit.app/
 
 ---
-<img src="images/streamlite.png" width="600">
+<img src="images/streamlit.png" width="600">
 ---
 
 ## 1. Business Problem
