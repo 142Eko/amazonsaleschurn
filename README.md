@@ -40,6 +40,7 @@ Other statuses (Pending, Return, etc.) were excluded because they are not Churn 
 Merchant (18.74%) is significantly riskier than Amazon (12.84%).
 
 ![Churn Rate by Fulfilment](images/fulfil.png)
+
 **Insight:** Customers trust Amazon's delivery speed and consistency more.
 
 ### 3.2 Interaction Effect - Fulfilment x Ship Service Level
