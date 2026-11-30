@@ -60,7 +60,7 @@ Set (14.96%) and kurta (14.86%) are highest. Dupatta (0%) was ignored because n 
 ![Churn Rate by Category](images/cat.png)
 
 ### 3.5 B2B vs B2C
-B2B orders are much safer (8.50%) than B2C (14.60%).
+B2B orders are much safer (8.51%) than B2C (14.60%).
 
 ![B2B and Ship](images/b2b_ship.png)
 
