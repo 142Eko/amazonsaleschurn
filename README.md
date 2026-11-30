@@ -48,14 +48,14 @@ The riskiest segment is Merchant + Standard (18.74%), while Amazon + Standard is
 
 
 ### 3.3 Size
-XS has the highest churn (17.08%), with a clear ordering XS > S > M > L > XL. Size mismatch is a key Cancel trigger.
+XS has the highest churn (17.1%), with a clear ordering XS > S > M > L > XL. Size mismatch is a key Cancel trigger.
 
 ![Churn Rate by Size](images/size.png)
 
 **Insight:** Most likely due to size chart / fitting issues. XS customers are more often disappointed because the size does not match expectations, then they never come back.
 
 ### 3.4 Category
-Set (14.95%) and kurta (14.86%) are highest. Dupatta (0%) was ignored because n < 5.
+Set (14.96%) and kurta (14.86%) are highest. Dupatta (0%) was ignored because n < 5.
 
 ![Churn Rate by Category](images/cat.png)
 
