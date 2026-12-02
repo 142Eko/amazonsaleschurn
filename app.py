@@ -95,9 +95,8 @@ def load_model():
 
 model = load_model()
 
-# --- 2. AUTO-MAPPING FOR HR FILES (Bulk Upload) ---
+# --- 2. Bulk Upload ---
 def clean_hr_file(df):
-    """Let HR files with different column names still be readable"""
     df.columns = [str(c).strip().lower().replace(' ', '_').replace('-', '_') for c in df.columns]
 
     mapping = {
